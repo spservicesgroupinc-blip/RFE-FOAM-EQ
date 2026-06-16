@@ -15,8 +15,8 @@ import {
   ClipboardList, RefreshCw, Factory, ArrowRightLeft
 } from 'lucide-react';
 
-// Replace with your deployed Web App URL from Google Apps Script
-const BACKEND_URL = "https://script.google.com/macros/s/AKfycbx8LAGEPTMfh1lsctMBSHMlSuiJSwyCp233x03Ky0wTlYf_AVSDiUvRDIeHNChvQ0pf1A/exec";
+// Securely proxied via the server-side proxy
+const BACKEND_URL = "/api/backend";
 
 // Default Images (Fallbacks)
 const DEFAULT_HERO = "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop";
